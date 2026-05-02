@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Keyword Extractor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Keyword Extractor</h1>
+    <p>Pull the most important keywords and key phrases from any block of text using TF-based scoring.</p>
+  </header>
+  <div class="card">
+    <label>Text</label>
+    <textarea id="text" placeholder="paste a long article or document"></textarea>
+    <button class="btn btn-primary" id="go">Extract Keywords</button>
+  </div>
+  <div class="card"><h2>Top Keywords</h2><div id="out"></div></div>
+  <footer>Runs entirely in your browser. Nothing is sent anywhere.</footer>
+</div>
+<div class="toast" id="toast">Copied!</div>
+<script src="script.js"></script>
+</body>
+</html>
